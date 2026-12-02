@@ -1,0 +1,17 @@
+{
+  "name": "hobo-online",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Online services for the Hobo 1-7 Windows and Nintendo 3DS ports: accounts, speedrun leaderboards and online co-op.",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "db:migrate:local": "wrangler d1 migrations apply hobo-online-db --local",
+    "db:migrate:remote": "wrangler d1 migrations apply hobo-online-db --remote",
+    "test": "node --experimental-sqlite --no-warnings test/run.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "^4.0.0"
+  }
+}

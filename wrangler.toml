@@ -1,0 +1,13 @@
+name = "hobo-online-api"
+main = "src/index.js"
+compatibility_date = "2025-11-01"
+workers_dev = true
+
+[[d1_databases]]
+binding = "DB"
+database_name = "hobo-online-db"
+database_id = "REPLACE_WITH_DATABASE_ID"
+migrations_dir = "migrations"
+
+[vars]
+SERVICE_VERSION = "0.1.0"
