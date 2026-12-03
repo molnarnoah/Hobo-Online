@@ -6,7 +6,7 @@ workers_dev = true
 [[d1_databases]]
 binding = "DB"
 database_name = "hobo-online-db"
-database_id = "REPLACE_WITH_DATABASE_ID"
+database_id = "450f58c0-8924-430f-9994-dca98034eb89"
 migrations_dir = "migrations"
 
 [vars]
